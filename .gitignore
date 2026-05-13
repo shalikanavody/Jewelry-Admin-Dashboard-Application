@@ -1,0 +1,45 @@
+# Environment
+.env
+.env.local
+
+# Node
+node_modules/
+frontend/node_modules/
+npm-debug.log*
+
+# Build outputs
+frontend/dist/
+frontend/build/
+backend/target/
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+
+# Maven
+backend/.mvn/wrapper/maven-wrapper.jar
+backend/.mvn
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# IDE
+.idea/
+*.iml
+*.iws
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker volumes (local dev)
+mysql_data/
+
+# Logs
+*.log
+logs/
